@@ -49,13 +49,21 @@ Open and run the notebooks (.ipynb files) in the order:
 Review the dataset files and report PDF for context and results.
 
 📂 Folder Structure
+
 ├── 1_dynamical_mass_Anay.ipynb
+
 ├── 2_hubble_parameter.ipynb
+
 ├── Pantheon+SH0ES.dat
+
 ├── Skyserver_SQL6_24_2025 3_42_32 AM.xls
+
 ├── Report_Dynamical Mass_Supernova Cosmology_748456.pdf
+
 ├── India Space Academy.PDF.pdf
+
 ├── Internship_certificate.PDF.pdf
+
 └── README.md   ← (this file)
 
 🔐 **License & Attribution**
